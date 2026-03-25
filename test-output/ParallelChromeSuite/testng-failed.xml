@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [ParallelChromeSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="ChromeTest2(failed)">
+    <parameter name="browser" value="FireFox"/>
+    <classes>
+      <class name="All_Tests.CheckLimit">
+        <methods>
+          <include name="UserLogin"/>
+          <include name="start"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- All_Tests.CheckLimit -->
+    </classes>
+  </test> <!-- ChromeTest2(failed) -->
+  <test thread-count="5" parallel="tests" name="ChromeTest5(failed)">
+    <parameter name="browser" value="FireFox"/>
+    <classes>
+      <class name="All_Tests.CheckLimit">
+        <methods>
+          <include name="UserLogin"/>
+          <include name="start"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- All_Tests.CheckLimit -->
+    </classes>
+  </test> <!-- ChromeTest5(failed) -->
+  <test thread-count="5" parallel="tests" name="ChromeTest4(failed)">
+    <parameter name="browser" value="FireFox"/>
+    <classes>
+      <class name="All_Tests.CheckLimit">
+        <methods>
+          <include name="UserLogin"/>
+          <include name="start"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- All_Tests.CheckLimit -->
+    </classes>
+  </test> <!-- ChromeTest4(failed) -->
+  <test thread-count="5" parallel="tests" name="ChromeTest3(failed)">
+    <parameter name="browser" value="FireFox"/>
+    <classes>
+      <class name="All_Tests.CheckLimit">
+        <methods>
+          <include name="UserLogin"/>
+          <include name="start"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- All_Tests.CheckLimit -->
+    </classes>
+  </test> <!-- ChromeTest3(failed) -->
+  <test thread-count="5" parallel="tests" name="ChromeTest1(failed)">
+    <parameter name="browser" value="FireFox"/>
+    <classes>
+      <class name="All_Tests.CheckLimit">
+        <methods>
+          <include name="UserLogin"/>
+          <include name="start"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- All_Tests.CheckLimit -->
+    </classes>
+  </test> <!-- ChromeTest1(failed) -->
+</suite> <!-- Failed suite [ParallelChromeSuite] -->

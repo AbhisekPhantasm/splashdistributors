@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="4" parallel="tests" name="Failed suite [OrderStressSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="4" parallel="tests" name="User4(failed)">
+    <classes>
+      <class name="TaxTestcase.user4">
+        <methods>
+          <include name="checkoutProduct"/>
+          <include name="teardown"/>
+          <include name="start"/>
+        </methods>
+      </class> <!-- TaxTestcase.user4 -->
+    </classes>
+  </test> <!-- User4(failed) -->
+  <test thread-count="4" parallel="tests" name="User1(failed)">
+    <classes>
+      <class name="TaxTestcase.user1">
+        <methods>
+          <include name="teardown"/>
+          <include name="start"/>
+          <include name="checkoutProduct"/>
+        </methods>
+      </class> <!-- TaxTestcase.user1 -->
+    </classes>
+  </test> <!-- User1(failed) -->
+  <test thread-count="4" parallel="tests" name="User3(failed)">
+    <classes>
+      <class name="TaxTestcase.user3">
+        <methods>
+          <include name="teardown"/>
+          <include name="start"/>
+          <include name="checkoutProduct"/>
+        </methods>
+      </class> <!-- TaxTestcase.user3 -->
+    </classes>
+  </test> <!-- User3(failed) -->
+  <test thread-count="4" parallel="tests" name="User2(failed)">
+    <classes>
+      <class name="TaxTestcase.user2">
+        <methods>
+          <include name="teardown"/>
+          <include name="start"/>
+          <include name="checkoutProduct"/>
+        </methods>
+      </class> <!-- TaxTestcase.user2 -->
+    </classes>
+  </test> <!-- User2(failed) -->
+</suite> <!-- Failed suite [OrderStressSuite] -->

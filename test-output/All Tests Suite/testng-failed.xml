@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [All Tests Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="Utils.ExtentTestNGListener"/>
+  </listeners>
+  <test thread-count="5" name="Check Single Limit(failed)">
+    <classes>
+      <class name="All_Tests.CheckSingleLimit">
+        <methods>
+          <include name="start"/>
+          <include name="singleLimit"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- All_Tests.CheckSingleLimit -->
+    </classes>
+  </test> <!-- Check Single Limit(failed) -->
+  <test thread-count="5" name="Check Variation Limit(failed)">
+    <classes>
+      <class name="All_Tests.CheckVariationLimit">
+        <methods>
+          <include name="variationLimit"/>
+          <include name="start"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- All_Tests.CheckVariationLimit -->
+    </classes>
+  </test> <!-- Check Variation Limit(failed) -->
+</suite> <!-- Failed suite [All Tests Suite] -->

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="All Tests Suite - Simple" verbose="1">
+    
+    <listeners>
+        <listener class-name="Utils.ExtentTestNGListener"/>
+    </listeners>
+    
+    <test name="All Selected Tests">
+        <classes>
+            <class name="All_Tests.Login_Test"/>
+            <class name="All_Tests.Search_Test"/>
+            <class name="All_Tests.HomePage_Test"/>
+            <class name="All_Tests.Footer_Test"/>
+            <class name="All_Tests.Profile_Test"/>
+            <class name="All_Tests.Category_Test"/>
+            <class name="All_Tests.Cart_Test"/>
+            <class name="All_Tests.CheckSingleLimit"/>
+            <class name="All_Tests.CheckVariationLimit"/>
+            <class name="All_Tests.AddProduct"/>
+        </classes>
+    </test>
+    
+</suite>
+

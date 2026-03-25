@@ -1,0 +1,11 @@
+/app/src/main/java/EcomFunctionality/Cart.java
+/app/src/main/java/EcomFunctionality/Categories.java
+/app/src/main/java/EcomFunctionality/Footer.java
+/app/src/main/java/EcomFunctionality/HomePage.java
+/app/src/main/java/EcomFunctionality/Login.java
+/app/src/main/java/EcomFunctionality/ProductLimit.java
+/app/src/main/java/EcomFunctionality/Products.java
+/app/src/main/java/EcomFunctionality/Profile.java
+/app/src/main/java/EcomFunctionality/Search.java
+/app/src/main/java/Utils/ActionsUtils.java
+/app/src/main/java/Utils/ExtentReportsManager.java

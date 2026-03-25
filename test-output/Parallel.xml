@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParallelChromeSuite" parallel="tests" thread-count="5">
+    
+    <test name="ChromeTest1">
+        <parameter name="browser" value="FireFox"/>
+        <classes>
+            <class name="All_Tests.CheckLimit"/>
+        </classes>
+    </test>
+    
+    <test name="ChromeTest2">
+        <parameter name="browser" value="FireFox"/>
+        <classes>
+            <class name="All_Tests.CheckLimit"/>
+        </classes>
+    </test>
+    
+    <test name="ChromeTest3">
+        <parameter name="browser" value="FireFox"/>
+        <classes>
+            <class name="All_Tests.CheckLimit"/>
+        </classes>
+    </test>
+
+    <test name="ChromeTest4">
+        <parameter name="browser" value="FireFox"/>
+        <classes>
+            <class name="All_Tests.CheckLimit"/>
+        </classes>
+    </test>
+
+    <test name="ChromeTest5">
+        <parameter name="browser" value="FireFox"/>
+        <classes>
+            <class name="All_Tests.CheckLimit"/>
+        </classes>
+    </test>
+
+</suite>
